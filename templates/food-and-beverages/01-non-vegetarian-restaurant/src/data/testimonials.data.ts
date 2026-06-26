@@ -1,0 +1,58 @@
+import type { Testimonial } from '@/types'
+
+export const testimonials: Testimonial[] = [
+  {
+    id: 'ts-01',
+    name: 'Siddharth Rajan',
+    title: 'Food Critic — The Hindu',
+    quote: 'Aurum Grill redefines what a non-vegetarian restaurant can be in India. The Seekh Kebab alone is worth the drive across the city. The atmosphere is electric, the service impeccable, and every plate arrives like a work of art. This is not just dining — it\'s theatre.',
+    rating: 5,
+    date: '2025-11-14',
+    platform: 'Google',
+  },
+  {
+    id: 'ts-02',
+    name: 'Preethi Krishnaswamy',
+    title: 'Corporate Director, Infosys',
+    quote: 'We hosted our annual leadership dinner at Aurum Grill for 35 guests and the team exceeded every expectation. From the menu curation to the private dining setup — absolute professionals. The Mixed Grill Platter was a showstopper. Our guests are still talking about it three months later.',
+    rating: 5,
+    date: '2025-10-28',
+    platform: 'Zomato',
+  },
+  {
+    id: 'ts-03',
+    name: 'James & Rebecca Carter',
+    title: 'Travellers — London, UK',
+    quote: 'We visited on a recommendation and it is now the #1 reason we\'d return to Chennai. Chef Arjun came out to our table personally. The Black Angus Ribeye was restaurant-quality worthy of London or New York, at a fraction of the price. Genuinely world-class.',
+    rating: 5,
+    date: '2025-09-05',
+    platform: 'TripAdvisor',
+  },
+  {
+    id: 'ts-04',
+    name: 'Arun Balakrishnan',
+    title: 'Food Blogger — @AromaticChennai',
+    quote: 'The Chettinad Lamb Curry made me emotional. It tasted exactly like what my grandmother used to cook. Chef Priya has found a way to honour tradition while elevating it to fine dining. The flavour depth, the spice balance — this is exceptional. Aurum is my permanent recommendation.',
+    rating: 5,
+    date: '2025-12-01',
+    platform: 'Instagram',
+  },
+  {
+    id: 'ts-05',
+    name: 'Meera Shah',
+    title: 'Wedding Client',
+    quote: 'We booked Aurum Grill for our reception dinner of 80 guests. The private event coordination was flawless. Our guests raved about the biryani, the kebabs, and the dessert spread for weeks afterward. Kavitha and the team made our special day truly unforgettable.',
+    rating: 5,
+    date: '2025-08-20',
+    platform: 'Google',
+  },
+  {
+    id: 'ts-06',
+    name: 'Dr. Kiran Patel',
+    title: 'Physician & Food Enthusiast',
+    quote: 'As someone who travels globally for work, I have dined at some of the finest establishments in the world. Aurum Grill belongs in that company. The sourcing of ingredients, the consistency of the kitchen, and the genuine warmth of the team place this restaurant in a category of its own in South India.',
+    rating: 5,
+    date: '2025-07-11',
+    platform: 'Google',
+  },
+]

@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base ─────────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+  body {
+    @apply bg-cream-100 text-ink-700 font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-forest-800;
+    font-optical-sizing: auto;
+  }
+
+  a { @apply transition-colors duration-200; }
+  img { @apply max-w-full; }
+
+  ::-webkit-scrollbar       { width: 6px; }
+  ::-webkit-scrollbar-track { background: #F3ECDF; }
+  ::-webkit-scrollbar-thumb { background: #3C6B47; border-radius: 9999px; }
+
+  ::selection { background: rgba(60,107,71,0.18); color: #16331F; }
+
+  :focus-visible { outline: 2px solid #3C6B47; outline-offset: 3px; }
+}
+
+/* ─── Components ────────────────────────────────────────────────────────── */
+@layer components {
+  .section-inner { @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-10; }
+
+  /* Buttons — pill, organic */
+  .btn-forest {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full
+           font-sans font-semibold text-sm text-cream-50 bg-forest-700
+           transition-all duration-300;
+  }
+  .btn-forest:hover {
+    @apply bg-forest-600;
+    box-shadow: 0 14px 34px rgba(30,58,43,0.28);
+    transform: translateY(-2px);
+  }
+  .btn-clay {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full
+           font-sans font-semibold text-sm text-cream-50 bg-clay-500
+           transition-all duration-300;
+  }
+  .btn-clay:hover { @apply bg-clay-600; transform: translateY(-2px); }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full
+           font-sans font-semibold text-sm text-forest-700 border border-forest-700/30
+           transition-all duration-300;
+  }
+  .btn-outline:hover { @apply border-forest-700/70 bg-forest-700/5; transform: translateY(-2px); }
+  .btn-ghost {
+    @apply inline-flex items-center gap-1.5 font-sans font-medium text-sm text-forest-700
+           transition-colors duration-200 hover:text-clay-500;
+  }
+
+  /* Cards */
+  .card-organic {
+    @apply bg-cream-50 rounded-4xl border border-forest-700/10 shadow-soft
+           transition-all duration-300;
+  }
+  .card-organic:hover { @apply shadow-card; transform: translateY(-4px); }
+
+  /* Light glass (for the floating navbar / chips) */
+  .glass-cream {
+    background: rgba(250, 247, 240, 0.72);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(30, 58, 43, 0.08);
+  }
+
+  /* Eyebrow label */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-sans text-[11px] font-semibold
+           uppercase tracking-[0.22em] text-leaf-500;
+  }
+
+  /* Inputs */
+  .input-field {
+    @apply w-full bg-cream-50 border border-forest-700/15 rounded-2xl px-4 py-3.5
+           font-sans text-sm text-ink-700 placeholder:text-muted-400
+           transition-all duration-200;
+  }
+  .input-field:focus { @apply outline-none border-forest-600; box-shadow: 0 0 0 3px rgba(60,107,71,0.1); }
+
+  /* Tag pill */
+  .tag {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-medium
+           bg-leaf-500/10 text-forest-600 border border-leaf-500/20;
+  }
+}
+
+/* ─── Utilities ─────────────────────────────────────────────────────────── */
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .perspective-1200 { perspective: 1200px; }
+  .preserve-3d { transform-style: preserve-3d; }
+
+  /* Animated underline link */
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1.5px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.35s ease;
+  }
+  .link-underline:hover { background-size: 100% 1.5px; }
+
+  .prose-veg p { @apply font-sans text-base text-ink-500 leading-relaxed; }
+  .prose-veg h2, .prose-veg h3 { @apply font-display text-forest-800; }
+}

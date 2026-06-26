@@ -1,0 +1,54 @@
+========================================================
+  ASSETS GUIDE - Vegetarian Restaurant Template
+  Template ID : 02
+  Category    : Food & Beverages
+========================================================
+
+ASSET STRUCTURE (only two folders)
+
+  public/assets/
+    |- images/   All photos used across the site (.jpg / .png / .webp)
+    |- videos/   Any background or showcase videos (.mp4 / .webm)
+
+That is the entire structure - keep it flat. Drop every image
+straight into /images/ and every video straight into /videos/.
+
+--------------------------------------------------------
+HOW IMAGES ARE REFERENCED
+--------------------------------------------------------
+
+Images are referenced from code by file name, for example:
+
+  /assets/images/01.jpg
+  /assets/images/hero-bg.jpg
+
+Use simple, lowercase names (01.jpg, 02.jpg ... or descriptive
+names like paneer-tikka.jpg). Then point the matching path in the
+data / config files below.
+
+WHERE THE PATHS LIVE
+  - src/config/template.config.ts   Brand / hero / OG image
+  - src/data/menu.data.ts           Menu item photos
+  - src/data/team.data.ts           Team member photos
+  - src/data/blog.data.ts           Blog cover photos
+  - src/data/events.data.ts         Event photos
+  - src/pages/GalleryPage.tsx       Gallery grid photos
+
+RECOMMENDED SIZES
+  - Hero / background : 1920x1080 (landscape)
+  - Menu / dish       : 800x600
+  - Team portrait     : 400x500
+  - Blog / event      : 1200x800
+  - Gallery           : 800x800 or mixed
+
+VIDEOS (optional)
+  Place .mp4 / .webm files in /videos/ and reference them as
+  /assets/videos/your-file.mp4. Keep them compressed (<10 MB)
+  for fast loading. The folder is empty by default.
+
+TIPS
+  - Use .webp where possible for smaller files.
+  - Compress images (tinypng.com) before adding them.
+  - Keep file names lowercase with no spaces.
+
+========================================================

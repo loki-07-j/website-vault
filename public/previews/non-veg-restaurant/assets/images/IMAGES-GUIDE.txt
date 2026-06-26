@@ -1,0 +1,79 @@
+========================================================
+  IMAGES GUIDE — Non-Vegetarian Restaurant Template
+  Template ID : 01
+  Category    : Food & Beverages
+========================================================
+
+DROP YOUR UPLOADED ASSETS INTO THE MATCHING FOLDER BELOW.
+
+/hero/
+  - hero-bg.jpg          Main hero background (1920×1080 min, landscape)
+  - hero-dish.png        Hero feature dish (transparent background preferred)
+  - hero-bg-mobile.jpg   Mobile-optimised hero (828×1792)
+
+/about/
+  - restaurant-interior.jpg   Wide shot of dining area
+  - chef-portrait.jpg         Head chef full or half-body
+  - kitchen-action.jpg        Kitchen team at work
+  - story-bg.jpg              Background image for "Our Story" section
+
+/menu/
+  - [dish-name].jpg   One image per menu item (800×600 recommended)
+  Example filenames:
+    grilled-chicken.jpg
+    mutton-biryani.jpg
+    tandoori-platter.jpg
+    seafood-special.jpg
+    kebab-selection.jpg
+    (add as many as needed)
+
+/gallery/
+  - gallery-01.jpg through gallery-12.jpg (or more)
+  Mix of: food close-ups, ambience shots, events, chef moments
+
+/team/
+  - [firstname-lastname].jpg   One per team member (400×500, portrait)
+  Example:
+    rajesh-kumar.jpg
+    priya-nair.jpg
+    arun-mehta.jpg
+
+/events/
+  - event-01.jpg   Private dining
+  - event-02.jpg   Corporate event
+  - event-03.jpg   Birthday / celebration setup
+  - event-04.jpg   Festive special
+
+/blog/
+  - post-01.jpg   Blog post 1 cover
+  - post-02.jpg   Blog post 2 cover
+  - post-03.jpg   Blog post 3 cover
+  - post-04.jpg   Blog post 4 cover
+  - post-05.jpg   Blog post 5 cover
+  - post-06.jpg   Blog post 6 cover
+
+/logo/
+  - logo.svg         Primary logo (SVG preferred)
+  - logo.png         PNG fallback (transparent background)
+  - logo-white.svg   White/inverted version for dark backgrounds
+  - favicon.ico      32×32 favicon
+
+/videos/ (optional)
+  - hero-loop.mp4    Short looping hero background video (10-30s, muted)
+
+========================================================
+RECOMMENDED IMAGE FORMATS
+  Photos   : JPG (quality 85-90)
+  Logos    : SVG (preferred) or PNG with transparency
+  Icons    : SVG
+
+RECOMMENDED SIZES
+  Hero bg    : 1920×1080 px minimum
+  Dish cards : 800×600 px
+  Team       : 400×500 px
+  Blog cover : 1200×630 px
+  Gallery    : 1200×800 px minimum
+
+NOTE: Actual images are NOT included in the template.
+Buyers must supply their own licensed photography.
+========================================================

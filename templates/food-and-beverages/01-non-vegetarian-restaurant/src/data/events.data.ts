@@ -1,0 +1,83 @@
+import type { EventType } from '@/types'
+
+export const eventTypes: EventType[] = [
+  {
+    id: 'ev-01',
+    title: 'Private Dining',
+    subtitle: 'Intimate Excellence',
+    description: 'An exclusive dining experience for 10–20 guests in our Aurum Chamber. Personalised menu consultation with Executive Chef Arjun Mehta, private bar service, ambient lighting design, and dedicated table butler. Perfect for proposals, anniversaries and milestone birthdays.',
+    capacity: '10–20 Guests',
+    image: '/assets/images/22.jpg',
+    features: [
+      'Menu consultation with Head Chef',
+      'Private sommelier service',
+      'Custom floral arrangements',
+      'Dedicated event host',
+      'AV & ambient sound system',
+      'Photography coordination',
+    ],
+    priceNote: 'From ₹50,000 minimum spend',
+    icon: 'Crown',
+  },
+  {
+    id: 'ev-02',
+    title: 'Corporate Events',
+    subtitle: 'Impress Your Stakeholders',
+    description: 'Aurum Grill is the preferred venue for Chennai\'s corporate elite. Whether it\'s a board dinner, client appreciation evening or team celebration, we deliver flawless service, premium menus and a setting that communicates prestige. Full AV, presentation facilities and private bar available.',
+    capacity: '20–80 Guests',
+    image: '/assets/images/25.jpg',
+    features: [
+      'Presentation & AV facilities',
+      'Branded menu cards',
+      'Welcome drink arrangements',
+      'Buffet or plated service',
+      'Corporate invoice & GST receipt',
+      'Dedicated event coordinator',
+    ],
+    priceNote: 'From ₹75,000 minimum spend',
+    icon: 'Briefcase',
+  },
+  {
+    id: 'ev-03',
+    title: 'Wedding & Celebrations',
+    subtitle: 'Make It Unforgettable',
+    description: 'From engagement dinners to reception banquets, Aurum Grill transforms every celebration into a memory that lasts. Our Grand Pavilion seats up to 80 guests in breathtaking surroundings. We offer full venue buyouts for larger gatherings with bespoke décor and entertainment.',
+    capacity: '40–80 Guests (buyout available)',
+    image: '/assets/images/22.jpg',
+    features: [
+      'Bespoke menu design',
+      'Grand Pavilion exclusive access',
+      'Custom cake & dessert table',
+      'Entertainment coordination',
+      'Luxury table décor included',
+      'Bridal/groom welcome suite',
+    ],
+    priceNote: 'From ₹1,50,000 minimum spend',
+    icon: 'Heart',
+  },
+  {
+    id: 'ev-04',
+    title: 'Chef\'s Table',
+    subtitle: 'An Intimate Culinary Journey',
+    description: 'The most exclusive dining experience at Aurum Grill. Seats only 8 guests at our Chef\'s Table, positioned in the kitchen itself. Chef Arjun designs a unique 9-course degustation tasting menu for your group, prepared and narrated live. Available on select Saturday evenings by advance booking only.',
+    capacity: 'Maximum 8 Guests',
+    image: '/assets/images/03.jpg',
+    features: [
+      '9-course degustation menu',
+      'Kitchen-side seating',
+      'Live narration by Head Chef',
+      'House-crafted beverage pairings',
+      'Personalised recipe cards',
+      'Chef photograph & signature',
+    ],
+    priceNote: '₹4,500 per person (exclusive)',
+    icon: 'ChefHat',
+  },
+]
+
+export const eventHighlights = [
+  { stat: '500+', label: 'Events Hosted' },
+  { stat: '98%',  label: 'Client Satisfaction' },
+  { stat: '80',   label: 'Max Guest Capacity' },
+  { stat: '4',    label: 'Unique Venue Spaces' },
+]

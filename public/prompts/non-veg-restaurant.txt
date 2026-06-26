@@ -1,0 +1,93 @@
+WEBSITE VAULT - AI CUSTOMISATION PROMPT
+Template: Non-Vegetarian Restaurant (Aurum Grill)
+Stack: React + TypeScript + Vite + Tailwind CSS + Framer Motion
+
+------------------------------------------------------------
+HOW TO USE
+------------------------------------------------------------
+1. Replace every [BRACKET] below with your real business details.
+2. Copy this entire prompt.
+3. Paste it into Claude, ChatGPT, or Gemini together with the
+   template's source files (or open it inside your code editor's
+   AI assistant).
+4. The AI will update the config and data files so the whole site
+   reflects your brand - no manual file hunting required.
+
+------------------------------------------------------------
+THE PROMPT
+------------------------------------------------------------
+
+You are customising a premium dark-gold non-vegetarian restaurant
+website template. Apply the following brand details across the
+project. Keep the existing design system, animations, layout and
+component structure intact - only change content, copy, colours,
+fonts and images. Do not introduce new dependencies.
+
+== BRAND BASICS (edit src/config/template.config.ts) ==
+- Restaurant name: [RESTAURANT NAME]
+- Tagline / slogan: [SHORT TAGLINE, e.g. "Where Fire Meets Artistry"]
+- One-line description: [WHAT MAKES YOU SPECIAL IN ONE SENTENCE]
+- City / location label: [CITY, AREA]
+- Full address: [STREET, AREA, CITY, PINCODE]
+- Phone: [+91 XXXXX XXXXX]
+- WhatsApp: [+91 XXXXX XXXXX]
+- Email: [hello@yourbrand.com]
+- Opening hours: [e.g. Mon-Sun, 12:00 PM - 11:30 PM]
+- Social links: Instagram [URL], Facebook [URL], Zomato [URL], Swiggy [URL]
+- Reservation/booking link or number: [LINK OR PHONE]
+
+== BRAND VOICE ==
+Rewrite all hero, about, and section copy in this tone:
+[TONE, e.g. "luxurious, warm, heritage-driven, confident"].
+Replace every mention of "Aurum Grill" with [RESTAURANT NAME].
+
+== THEME & COLOURS (edit src/config/theme.config.ts) ==
+- Primary accent (currently gold #C8902A): [HEX]
+- Secondary accent: [HEX]
+- Keep the dark luxury background, or change base to: [HEX / "keep"]
+- Heading font: [GOOGLE FONT, or "keep Playfair Display"]
+- Body font: [GOOGLE FONT, or "keep Inter"]
+
+== MENU (edit src/data/menu.data.ts) ==
+Replace the sample dishes with my real menu. For each item provide:
+name, short description, price, category, image filename, and
+flags (chef's special / bestseller / spicy). My menu:
+[PASTE YOUR DISHES - name | description | price | category]
+
+== TEAM (edit src/data/team.data.ts) ==
+[NAME | ROLE | SHORT BIO | photo filename] for each member.
+
+== BLOG (edit src/data/blog.data.ts) ==
+[3-6 POSTS: title | excerpt | author | date | cover image].
+
+== EVENTS / PRIVATE DINING (edit src/data/events.data.ts) ==
+[EVENT TYPES YOU OFFER + short descriptions].
+
+== TESTIMONIALS (edit src/data/testimonials.data.ts) ==
+[3-6 REAL REVIEWS: quote | customer name | rating].
+
+== FAQ (edit src/data/faq.data.ts) ==
+[YOUR COMMON QUESTIONS + answers: reservations, parking,
+takeaway, dietary options, group bookings].
+
+== CAREERS (edit src/data/careers.data.ts) ==
+[OPEN ROLES, or set to "no openings" state].
+
+== IMAGES (public/assets/images) ==
+I will drop my photos into public/assets/images using the same file
+names (01.jpg ... 29.jpg). If I add new names, update the matching
+paths in the config/data files above. Videos go in
+public/assets/videos.
+
+== SEO (edit src/config/template.config.ts + src/components/common/SEO.tsx) ==
+- Page title: [RESTAURANT NAME - CITY | CUISINE]
+- Meta description: [150 CHARS ABOUT THE RESTAURANT]
+- Canonical domain: [https://www.yourbrand.com]
+- OG/Twitter share image: [/assets/images/XX.jpg]
+
+== FINAL CHECKS ==
+- Ensure no placeholder or lorem text remains anywhere.
+- Keep all 16 pages working and the build passing (npm run build).
+- Preserve responsiveness and the reduced-motion behaviour.
+
+End of prompt.

@@ -1,0 +1,69 @@
+WEBSITE VAULT - AI CUSTOMISATION PROMPT
+Template: Biryani Restaurant ("Zafraan")
+Stack: React + TypeScript + Vite + Tailwind CSS + Framer Motion + React Three Fiber (3D)
+
+------------------------------------------------------------
+HOW TO USE
+------------------------------------------------------------
+1. Replace every [BRACKET] below with your real business details.
+2. Copy this entire prompt.
+3. Paste it into Claude, ChatGPT, or Gemini together with the
+   template's source files (or open it in your editor's AI assistant).
+4. The AI will update the config and data files so the whole site
+   reflects your brand - no manual file hunting required.
+
+------------------------------------------------------------
+THE PROMPT
+------------------------------------------------------------
+
+You are customising a warm, dark, royal BIRYANI restaurant template
+with a 3D spice hero. Keep the design system, animations, 3D scene,
+layout and component structure intact - change only content, copy,
+colours, fonts and images. Do not add dependencies.
+
+== BRAND BASICS (edit src/config/template.config.ts) ==
+- Restaurant name: [RESTAURANT NAME]            (replaces "Zafraan")
+- Tagline: [SHORT TAGLINE]                       (e.g. "The Art of Dum")
+- Short description, established year, city, cuisine label
+- Phone / WhatsApp / Email, full address + map link
+- Opening hours: edit the `hours` array
+- Social links: edit the `social` object
+- Hero copy: edit the `hero` object (eyebrow, titleTop, titleAccent, subtitle)
+- Hero video: place your file at public/assets/videos and set hero.video
+- Stats: edit the `stats` array
+- Section images: edit the `images` object
+- Navigation labels: edit the `nav` array (note: left 3 + right 3 split)
+
+== THEME & COLOURS (edit tailwind.config.js + src/config/theme.config.ts) ==
+Palette is espresso/char + saffron + chili-red.
+- Re-skin by editing the `char / saffron / chili / cream` scales in
+  tailwind.config.js AND the matching hexes in theme.config.ts.
+- Fonts: Yeseva One (display) + Mulish (body), set in index.html.
+
+== 3D HERO (src/components/home/SpiceScene.tsx) ==
+The hero shows a lazy-loaded React Three Fiber scene of drifting
+"spice flecks" around a glowing core. To tweak: change the particle
+count, the geometry, or the emissive colours (currently saffron/amber).
+It is gated behind prefers-reduced-motion and lazy-loaded for speed.
+If you have a 3D model (.glb), you can load it with useGLTF from drei.
+
+== MENU (edit src/data/menu.data.ts) ==
+Categories + dishes. Each: name, description, price, category, image,
+tags[], signature(true/false). [PASTE YOUR MENU]
+
+== TEAM / BLOG / EVENTS / TESTIMONIALS / FAQ / CAREERS ==
+Edit the matching files in src/data/.
+
+== IMAGES & VIDEO (public/assets) ==
+Two folders only: /assets/images and /assets/videos. Drop photos in
+/images and your intro clip in /videos, then update paths in config/data.
+
+== SEO (index.html + src/components/common/SEO.tsx) ==
+Title, meta description, canonical, OG/Twitter image, JSON-LD Restaurant.
+
+== FINAL CHECKS ==
+- No placeholder/lorem text remains.
+- All 16 pages work and `npm run build` passes.
+- 3D scene stays lazy-loaded and reduced-motion safe.
+
+End of prompt.

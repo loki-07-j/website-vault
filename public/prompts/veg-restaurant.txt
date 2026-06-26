@@ -1,0 +1,85 @@
+WEBSITE VAULT - AI CUSTOMISATION PROMPT
+Template: Vegetarian Restaurant ("Verdant")
+Stack: React + TypeScript + Vite + Tailwind CSS + Framer Motion
+
+------------------------------------------------------------
+HOW TO USE
+------------------------------------------------------------
+1. Replace every [BRACKET] below with your real business details.
+2. Copy this entire prompt.
+3. Paste it into Claude, ChatGPT, or Gemini together with the
+   template's source files (or open it in your editor's AI assistant).
+4. The AI will update the config and data files so the whole site
+   reflects your brand - no manual file hunting required.
+
+------------------------------------------------------------
+THE PROMPT
+------------------------------------------------------------
+
+You are customising a light, organic, farm-to-table VEGETARIAN
+restaurant website template. Keep the existing design system,
+animations, layout and component structure intact - only change
+content, copy, colours, fonts and images. Do not add dependencies.
+
+== BRAND BASICS (edit src/config/template.config.ts) ==
+- Restaurant name: [RESTAURANT NAME]            (replaces "Verdant")
+- Tagline: [SHORT TAGLINE]                       (e.g. "Garden to Table")
+- Short description: [ONE LINE ABOUT THE PLACE]
+- Established year: [YYYY]
+- City: [CITY]
+- Cuisine label: [e.g. "Pure-Veg . Farm-to-Table"]
+- Phone / WhatsApp / Email: [...]
+- Full address + map link: [...]
+- Opening hours: edit the `hours` array
+- Social links: edit the `social` object
+- Hero copy: edit the `hero` object (eyebrow, titleTop, titleAccent, subtitle)
+- Hero video: place your file at public/assets/videos and set hero.video
+- Stats: edit the `stats` array (years, dishes, farms, rating)
+- Section images: edit the `images` object (one path re-skins a whole section)
+- Navigation labels: edit the `nav` array
+
+== THEME & COLOURS (edit tailwind.config.js + src/config/theme.config.ts) ==
+The palette is cream + forest-green + sage + terracotta (clay).
+- To re-skin, change the `cream / forest / leaf / sage / clay` colour
+  scales in tailwind.config.js AND the matching hexes in theme.config.ts.
+- Fonts are Fraunces (display) + DM Sans (body), loaded in index.html.
+  Swap the Google Fonts link + the fontFamily keys to change them.
+
+== MENU (edit src/data/menu.data.ts) ==
+Replace categories (`menuCategories`) and dishes. Each dish needs:
+name, description, price, category, image, tags[], signature(true/false).
+[PASTE YOUR DISHES]
+
+== TEAM (edit src/data/team.data.ts) ==
+[NAME | ROLE | BIO | image] per member.
+
+== JOURNAL / BLOG (edit src/data/blog.data.ts) ==
+[POSTS: slug | title | excerpt | body paragraphs | author | date | readTime | category | image]
+
+== EVENTS (edit src/data/events.data.ts) ==
+[PACKAGES: name | capacity | description | features[] | image]
+
+== TESTIMONIALS (edit src/data/testimonials.data.ts) ==
+[quote | author | role | rating]
+
+== FAQ (edit src/data/faq.data.ts) ==
+[category | question | answer]
+
+== CAREERS (edit src/data/careers.data.ts) ==
+[title | type | location | description]
+
+== IMAGES & VIDEO (public/assets) ==
+Two folders only: /assets/images and /assets/videos. Drop your photos
+in /images (keep names simple) and your hero clip in /videos, then
+update the matching paths in the config/data files above.
+
+== SEO (edit index.html + src/components/common/SEO.tsx) ==
+- Title / meta description / canonical / OG + Twitter image
+- JSON-LD Restaurant block in index.html
+
+== FINAL CHECKS ==
+- No placeholder or lorem text remains anywhere.
+- All 16 pages work and `npm run build` passes.
+- Keep responsiveness and the reduced-motion behaviour intact.
+
+End of prompt.
