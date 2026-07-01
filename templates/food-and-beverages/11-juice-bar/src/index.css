@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   VIVA — Cold-Pressed Juice & Smoothie Bar
+   Coconut-cream canvas · raspberry · tangerine · lime · plum
+   ============================================================ */
+
+@layer base {
+  * { -webkit-tap-highlight-color: transparent; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-coconut-50 text-plum-ink font-body antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display text-plum-ink;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection { background: #FF3D7F; color: #fff; }
+
+  /* scrollbar */
+  ::-webkit-scrollbar { width: 11px; height: 11px; }
+  ::-webkit-scrollbar-track { background: #FFF7EE; }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(#FF3D7F, #FF7A18);
+    border-radius: 999px;
+    border: 2px solid #FFF7EE;
+  }
+}
+
+@layer components {
+  .container-viva { @apply mx-auto w-full max-w-[1280px] px-5 sm:px-7 lg:px-10; }
+  .section { @apply py-16 sm:py-24 lg:py-28; }
+
+  /* eyebrow pill */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-berry-100 bg-berry-50
+           px-4 py-1.5 font-sans text-xs font-semibold uppercase tracking-[0.16em] text-berry-600;
+  }
+
+  /* buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-sans font-semibold rounded-full
+           transition-all duration-300 select-none whitespace-nowrap;
+  }
+  .btn-primary {
+    @apply btn px-7 py-3.5 bg-berry-500 text-white shadow-juicy
+           hover:bg-berry-400 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-tang {
+    @apply btn px-7 py-3.5 bg-tangerine-500 text-white shadow-tang
+           hover:bg-tangerine-400 hover:-translate-y-0.5;
+  }
+  .btn-dark {
+    @apply btn px-7 py-3.5 bg-plum-800 text-coconut-50 hover:bg-plum-700 hover:-translate-y-0.5;
+  }
+  .btn-outline {
+    @apply btn px-7 py-3.5 border-2 border-plum-ink/15 text-plum-ink
+           hover:border-berry-500 hover:text-berry-600 hover:-translate-y-0.5;
+  }
+  .btn-ghost {
+    @apply btn px-5 py-2.5 text-plum-ink/70 hover:text-berry-600;
+  }
+
+  /* cards */
+  .card {
+    @apply rounded-3xl border border-coconut-200 bg-white shadow-card;
+  }
+  .card-hover {
+    @apply transition-all duration-500 hover:-translate-y-1.5 hover:shadow-pop;
+  }
+
+  /* inputs */
+  .input {
+    @apply w-full rounded-2xl border-2 border-coconut-200 bg-coconut-50 px-4 py-3.5 text-plum-ink
+           placeholder:text-ash-400 outline-none transition
+           focus:border-berry-400 focus:bg-white;
+  }
+  .label { @apply mb-1.5 block font-sans text-xs font-semibold uppercase tracking-[0.12em] text-ash-500; }
+
+  /* chips / tags */
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-sans text-xs font-semibold;
+  }
+
+  /* text gradients */
+  .rainbow-text {
+    background: linear-gradient(95deg, #EC1C64, #FF7A18, #FFC107, #97D700, #8A3FFC);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .berry-text {
+    background: linear-gradient(120deg, #FF3D7F, #EC1C64);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+
+  /* dark section helper */
+  .on-dark { @apply text-coconut-50; }
+  .on-dark h1, .on-dark h2, .on-dark h3, .on-dark h4 { @apply text-coconut-50; }
+
+  /* wavy divider hook */
+  .hairline { @apply h-px w-full bg-gradient-to-r from-transparent via-coconut-300 to-transparent; }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+  /* offset for the mobile bottom tab bar so content isn't hidden */
+  .pb-tab { @apply pb-24 lg:pb-0; }
+}
+
+/* reduced motion: stop decorative loops */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

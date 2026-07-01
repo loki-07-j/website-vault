@@ -1,0 +1,80 @@
+WEBSITE VAULT - AI CUSTOMISATION PROMPT
+Template: Juice Bar ("Vivid Juicery")
+Stack: React + TypeScript + Vite + Tailwind CSS + Framer Motion + React Three Fiber (3D)
+
+------------------------------------------------------------
+HOW TO USE
+------------------------------------------------------------
+1. Replace every [BRACKET] below with your real business details.
+2. Copy this entire prompt.
+3. Paste it into Claude, ChatGPT, or Gemini together with the
+   template's source files (or open it in your editor's AI assistant).
+4. The AI will update the config and data files so the whole site
+   reflects your brand - no manual file hunting required.
+
+------------------------------------------------------------
+THE PROMPT
+------------------------------------------------------------
+
+You are customising a bright, energetic JUICE BAR / smoothie-bar template
+with a 3D floating "juice bubbles" hero. Keep the design system, animations,
+the 3D scene, the top-bar + mobile bottom-tab navigation, layout and
+component structure intact - change only content, copy, colours, fonts
+and images. Do not add dependencies.
+
+== BRAND BASICS (edit src/config/template.config.ts) ==
+- Juice bar name: [JUICE BAR NAME]               (replaces "Vivid")
+- Tagline: [SHORT TAGLINE]                        (e.g. "Drink the Rainbow")
+- Short description, established year, city
+- Phone / WhatsApp / Email, full address + map query
+- Opening hours: edit the `contact.hours` array
+- Social links: edit the `social` array
+- Hero copy: edit the `hero` object (kicker, headlineTop, headlinePop, sub, CTAs)
+- Stats: edit the `stats` array
+- Section image / video paths: edit the `images` object
+- Navigation labels: edit the `nav` array
+
+== THEME & COLOURS (edit tailwind.config.js + src/config/theme.config.ts) ==
+Palette is a bright coconut-cream canvas + raspberry-magenta (primary) +
+tangerine + lime + a blackberry-plum dark anchor — a full "rainbow" system.
+- Re-skin by editing the `coconut / plum / berry / tangerine / lime / sunny /
+  grape / ash` scales in tailwind.config.js AND the matching hexes in
+  theme.config.ts.
+- Three alternate presets are included at the bottom of theme.config.ts
+  (rainbow / greenPress / sunset) - copy one in to switch looks.
+- Fonts: Syne (display) + Outfit (body), set in index.html.
+
+== 3D HERO (src/components/home/JuiceBlobScene.tsx) ==
+The hero shows a lazy-loaded React Three Fiber field of translucent,
+glossy "juice bubbles" that gently drift around the hero media in the
+brand colours. To tweak: edit the `bubbles` array (position, scale,
+colour, opacity) or the lighting in JuiceBlobScene.tsx. It is
+lazy-loaded and only renders on wider, motion-allowing screens (a still
+poster + the intro video are shown otherwise). If you have a 3D model
+(.glb), load it with useGLTF from drei.
+
+== MENU (edit src/data/menu.data.ts) ==
+Categories (drinkCategories) + drinks. Each drink: name, category,
+ingredients[], description, price, priceUnit, kcal, benefit, color (hex,
+used for tag dots/accents), image, bestseller(true/false). [PASTE YOUR MENU]
+
+== CLEANSES / CREW / BLOG / TESTIMONIALS / FAQ / CAREERS ==
+Edit the matching files in src/data/ (events.data = cleanses & programs,
+team.data = crew, blog.data, testimonials.data, faq.data, careers.data).
+
+== IMAGES & VIDEO (public/assets) ==
+Two folders only: /assets/images and /assets/videos. Drop photos in
+/images and your intro clip in /videos, then update paths in config/data.
+Great shots: a colourful juice splash/pour (hero), bottle line-ups,
+produce flat-lays, the bar/counter, the team, and happy customers.
+
+== SEO (index.html + src/components/common/SEO.tsx) ==
+Title, meta description, canonical, OG/Twitter image, JSON-LD
+CafeOrCoffeeShop.
+
+== FINAL CHECKS ==
+- No placeholder/lorem text remains.
+- All 16 pages work and `npm run build` passes.
+- 3D scene stays lazy-loaded and reduced-motion safe.
+
+End of prompt.

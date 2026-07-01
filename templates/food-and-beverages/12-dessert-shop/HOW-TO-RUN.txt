@@ -1,0 +1,74 @@
+========================================================
+  HOW TO RUN — Dessert Shop Template
+  Template ID : 12
+  Category    : Food & Beverages
+  Tech Stack  : React + TypeScript + Vite + Tailwind CSS +
+                Framer Motion + React Three Fiber (3D)
+========================================================
+
+REQUIREMENTS
+  - Node.js  >= 18.x
+  - npm      >= 9.x  (or pnpm / yarn)
+
+SETUP
+  1. Open a terminal in this folder.
+
+  2. Install dependencies:
+       npm install
+
+  3. Start the development server:
+       npm run dev
+
+  4. Open your browser:
+       http://localhost:5173
+
+BUILD FOR PRODUCTION
+  npm run build
+
+  The production-ready output will be in the /dist folder.
+  Deploy the /dist folder to any static host:
+    - Netlify
+    - Vercel
+    - Cloudflare Pages
+    - AWS S3 + CloudFront
+    - cPanel (upload /dist contents to public_html)
+
+PREVIEW PRODUCTION BUILD LOCALLY
+  npm run preview
+
+CUSTOMISATION
+  1. Brand colours & fonts  → src/config/theme.config.ts
+  2. Business info          → src/config/template.config.ts
+  3. Dessert menu           → src/data/menu.data.ts
+  4. Team members           → src/data/team.data.ts
+  5. Blog posts             → src/data/blog.data.ts
+  6. Testimonials           → src/data/testimonials.data.ts
+  7. Events / catering      → src/data/events.data.ts
+  8. Careers / Jobs         → src/data/careers.data.ts
+  9. FAQ answers            → src/data/faq.data.ts
+  10. Images & videos       → public/assets/  (see assets/IMAGES-GUIDE.txt)
+                                 images go in /assets/images, videos in /assets/videos
+
+PAGES INCLUDED
+  /                   Home
+  /about              About Us
+  /menu               Dessert Menu
+  /reservations       Order / Custom Cake
+  /gallery            Photo Gallery
+  /events             Events & Catering
+  /team               Our Team
+  /careers            Careers
+  /blog               Blog & News
+  /blog/:slug         Individual Blog Post
+  /faq                FAQ
+  /contact            Contact Us
+  /privacy-policy     Privacy Policy
+  /terms              Terms & Conditions
+  /cookie-policy      Cookie Policy
+  /*                  404 Not Found
+
+SUPPORT
+  Template ID : 12-dessert-shop
+  Contact     : support@websitevault.com
+
+========================================================

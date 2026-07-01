@@ -1,0 +1,69 @@
+========================================================
+  ASSETS GUIDE - Tea Shop Template
+  Template ID : 08
+  Category    : Food & Beverages
+========================================================
+
+ASSET STRUCTURE (only two folders)
+
+  public/assets/
+    |- images/   All photos used across the site (.jpg / .png / .webp)
+    |- videos/   Any background or showcase videos (.mp4 / .webm)
+
+That is the entire structure - keep it flat. Drop every image
+straight into /images/ and every video straight into /videos/.
+
+--------------------------------------------------------
+HOW IMAGES ARE REFERENCED
+--------------------------------------------------------
+
+Images are referenced from code by file name, for example:
+
+  /assets/images/01.jpg
+  /assets/images/hero-bg.jpg
+
+Use simple, lowercase names (01.jpg, 02.jpg ... or descriptive
+names like masala-chai.jpg). Then point the matching path in
+the data / config files below.
+
+WHERE THE PATHS LIVE
+  - src/config/template.config.ts   Brand / hero / OG image
+  - src/data/menu.data.ts           Tea, chai & snack photos
+  - src/data/team.data.ts           Team member photos
+  - src/data/blog.data.ts           Blog cover photos
+  - src/data/events.data.ts         Tasting / event photos
+  - src/pages/GalleryPage.tsx       Gallery grid photos
+
+RECOMMENDED SIZES
+  - Hero / background : 1920x1080 (landscape)
+  - Tea / chai / dish : 800x600
+  - Team portrait     : 400x500
+  - Blog / event      : 1200x800
+  - Gallery           : 800x800 or mixed
+
+SUGGESTED SHOTS FOR A TEA SHOP (helps fill every section)
+  - Hero: steaming cup / pouring chai / cozy interior
+  - Loose-leaf teas, tea pots, brewing close-ups
+  - Signature drinks: masala chai, green tea, herbal blends, iced tea
+  - Snacks / pastries served alongside
+  - Shop ambience, seating, counter, the team at work
+  - Tea leaves / ingredients flat-lays for texture sections
+
+VIDEOS (optional)
+  Place .mp4 / .webm files in /videos/ and reference them as
+  /assets/videos/your-file.mp4. Keep them compressed (<10 MB)
+  for fast loading. A pouring-chai or brewing loop works great
+  as a hero background. The folder is empty by default.
+
+NOTE ON 3D (React Three Fiber)
+  This template may use a single 3D hero moment. Any 3D models
+  (.glb/.gltf) also live under /assets (e.g. /assets/models). Keep
+  them small and draco-compressed. A static poster image is shown
+  as a fallback (and when prefers-reduced-motion is on).
+
+TIPS
+  - Use .webp where possible for smaller files.
+  - Compress images (tinypng.com) before adding them.
+  - Keep file names lowercase with no spaces.
+
+========================================================

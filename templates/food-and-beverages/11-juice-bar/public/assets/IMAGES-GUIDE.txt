@@ -1,0 +1,69 @@
+========================================================
+  ASSETS GUIDE - Juice Bar Template
+  Template ID : 11
+  Category    : Food & Beverages
+========================================================
+
+ASSET STRUCTURE (only two folders)
+
+  public/assets/
+    |- images/   All photos used across the site (.jpg / .png / .webp)
+    |- videos/   Any background or showcase videos (.mp4 / .webm)
+
+That is the entire structure - keep it flat. Drop every image
+straight into /images/ and every video straight into /videos/.
+
+--------------------------------------------------------
+HOW IMAGES ARE REFERENCED
+--------------------------------------------------------
+
+Images are referenced from code by file name, for example:
+
+  /assets/images/01.jpg
+  /assets/images/hero-bg.jpg
+
+Use simple, lowercase names (01.jpg, 02.jpg ... or descriptive
+names like green-detox.jpg). Then point the matching path in
+the data / config files below.
+
+WHERE THE PATHS LIVE
+  - src/config/template.config.ts   Brand / hero / OG image
+  - src/data/menu.data.ts           Juice, smoothie & bowl photos
+  - src/data/team.data.ts           Team member photos
+  - src/data/blog.data.ts           Blog cover photos
+  - src/data/events.data.ts         Cleanse / program photos
+  - src/pages/GalleryPage.tsx       Gallery grid photos
+
+RECOMMENDED SIZES
+  - Hero / background : 1920x1080 (landscape)
+  - Juice / smoothie  : 800x600
+  - Team portrait     : 400x500
+  - Blog / program    : 1200x800
+  - Gallery           : 800x800 or mixed
+
+SUGGESTED SHOTS FOR A JUICE BAR (helps fill every section)
+  - Hero: a vivid pour / splash / fresh fruit, lots of colour
+  - Cold-pressed juice bottles, smoothies, açaí / smoothie bowls
+  - Fresh produce flat-lays (citrus, greens, berries) for texture
+  - The bar / counter, fridges of bottles, the team at work
+  - Happy customers with cups, on-the-go lifestyle shots
+  - Cleanse line-ups / bottle sets for the programs page
+
+VIDEOS (optional)
+  Place .mp4 / .webm files in /videos/ and reference them as
+  /assets/videos/your-file.mp4. Keep them compressed (<10 MB)
+  for fast loading. A pour / blend / splash loop makes a great
+  hero background. The folder is empty by default.
+
+NOTE ON 3D (React Three Fiber)
+  This template may use a single 3D hero moment. Any 3D models
+  (.glb/.gltf) also live under /assets (e.g. /assets/models). Keep
+  them small and draco-compressed. A static poster image is shown
+  as a fallback (and when prefers-reduced-motion is on).
+
+TIPS
+  - Use .webp where possible for smaller files.
+  - Compress images (tinypng.com) before adding them.
+  - Keep file names lowercase with no spaces.
+
+========================================================

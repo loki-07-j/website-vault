@@ -1,0 +1,78 @@
+WEBSITE VAULT - AI CUSTOMISATION PROMPT
+Template: Tea Shop ("Amara Tea House")
+Stack: React + TypeScript + Vite + Tailwind CSS + Framer Motion + React Three Fiber (3D)
+
+------------------------------------------------------------
+HOW TO USE
+------------------------------------------------------------
+1. Replace every [BRACKET] below with your real business details.
+2. Copy this entire prompt.
+3. Paste it into Claude, ChatGPT, or Gemini together with the
+   template's source files (or open it in your editor's AI assistant).
+4. The AI will update the config and data files so the whole site
+   reflects your brand - no manual file hunting required.
+
+------------------------------------------------------------
+THE PROMPT
+------------------------------------------------------------
+
+You are customising a calm, premium TEA HOUSE template with a 3D
+tumbling tea-leaf hero. Keep the design system, animations, 3D scene,
+the vertical left-rail + full-screen overlay navigation, layout and
+component structure intact - change only content, copy, colours, fonts
+and images. Do not add dependencies.
+
+== BRAND BASICS (edit src/config/template.config.ts) ==
+- Tea house name: [TEA HOUSE NAME]               (replaces "Amara")
+- Tagline: [SHORT TAGLINE]                        (e.g. "The Art of the Leaf")
+- Short description, established year, city
+- Phone / WhatsApp / Email, full address + map query
+- Opening hours: edit the `contact.hours` array
+- Social links: edit the `social` array
+- Hero copy: edit the `hero` object (kicker, headline[], sub, CTAs)
+- Stats: edit the `stats` array
+- Section image / video paths: edit the `images` object
+- Navigation labels: edit the `nav` array
+
+== THEME & COLOURS (edit tailwind.config.js + src/config/theme.config.ts) ==
+Palette is a jewel-toned pine-teal/ink base + jade (primary) + honey-amber
+and copper accents + porcelain text.
+- Re-skin by editing the `ink / jade / honey / copper / clay / porcelain /
+  sage` scales in tailwind.config.js AND the matching hexes in theme.config.ts.
+- Three alternate presets are included at the bottom of theme.config.ts
+  (steepedPine / parchmentJade / matchaSlate) - copy one in to switch looks.
+- Fonts: Marcellus (display) + Jost (body), set in index.html.
+
+== 3D HERO (src/components/home/TeaLeavesScene.tsx) ==
+The hero shows a lazy-loaded React Three Fiber field of drifting,
+tumbling tea leaves with mouse parallax and depth fog. To tweak: change
+the leaf `count`, the PALETTE array (leaf colours), the leaf shape in
+makeLeafGeometry(), or the lighting. It is gated behind
+prefers-reduced-motion and lazy-loaded, with image 04 as the poster
+fallback. If you have a 3D model (.glb), load it with useGLTF from drei.
+
+== TEA MENU (edit src/data/menu.data.ts) ==
+Categories (teaCategories) + teas. Each tea: name, origin, category,
+notes, description, price, priceUnit, caffeine, brewTemp, brewTime,
+image, tags[], signature(true/false). [PASTE YOUR TEA LIST]
+
+== TEAM / BLOG / EVENTS / TESTIMONIALS / FAQ / CAREERS ==
+Edit the matching files in src/data/ (team.data, blog.data, events.data,
+testimonials.data, faq.data, careers.data).
+
+== IMAGES & VIDEO (public/assets) ==
+Two folders only: /assets/images and /assets/videos. Drop photos in
+/images and your intro clip in /videos, then update paths in config/data.
+Good shots: a hero pour (steam!), loose-leaf close-ups, brewing/gongfu,
+interiors, the team, and styled product flat-lays.
+
+== SEO (index.html + src/components/common/SEO.tsx) ==
+Title, meta description, canonical, OG/Twitter image, JSON-LD
+CafeOrCoffeeShop.
+
+== FINAL CHECKS ==
+- No placeholder/lorem text remains.
+- All 16 pages work and `npm run build` passes.
+- 3D scene stays lazy-loaded and reduced-motion safe.
+
+End of prompt.

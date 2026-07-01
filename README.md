@@ -59,10 +59,10 @@ Each entry records: `id`, `category`, `industry`, `templateName`, `status`, `pat
 | 5 | Madurai Special Restaurant | Pending |
 | 6 | Multi-Cuisine Restaurant | Pending |
 | 7 | International Cuisine Restaurant | Pending |
-| 8 | Tea Shop | Pending |
+| 8 | Tea Shop | ✅ Done |
 | 9 | Coffee Shop | Pending |
 | 10 | Chaat Shop | Pending |
-| 11 | Juice Bar | Pending |
+| 11 | Juice Bar | ✅ Done |
 | 12 | Dessert Shop | Pending |
 | 13 | Cake Shop | Pending |
 | 14 | Ice Cream Shop | Pending |
@@ -265,4 +265,4 @@ Home, About, Services, Solutions, Portfolio/Projects, Team, Careers, Blog, FAQ, 
 
 ---
 
-**Progress: 3 / 141 templates completed**
+**Progress: 5 / 141 templates completed**

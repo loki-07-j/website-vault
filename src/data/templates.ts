@@ -82,9 +82,12 @@ export const templates: Template[] = [
   {
     id: '8', name: 'Tea Shop', slug: 'tea-shop',
     industry: 'Tea Shop', category: 'Food & Beverages',
-    description: 'Cosy tea shop template with menu varieties, loyalty program and calming brand aesthetics.',
-    stack: ['React', 'TypeScript', 'Tailwind', 'Framer Motion'], tags: ['tea', 'cafe', 'beverage', 'menu'],
-    tier: 'starter', status: 'coming-soon', featured: false, previewColor: '#0c0906', accentColor: '#92400e', pattern: 'minimal',
+    description: 'Calm, premium tea house (“Amara”) — 3D tumbling tea-leaf hero (React Three Fiber), vertical left-rail + full-screen overlay nav, intro-video ritual, filterable 41-tea menu, tastings, gallery lightbox and journal. Jewel-toned pine-teal + jade + honey palette, Marcellus type, 16 pages.',
+    stack: ['React', 'TypeScript', 'Tailwind', 'Framer Motion', 'React Three Fiber'], tags: ['tea', 'tea house', 'chai', 'cafe', '3d'],
+    tier: 'pro', status: 'available', featured: true, previewColor: '#0A1714', accentColor: '#3FB286', pattern: 'dark',
+    livePreviewUrl: '/previews/tea-shop/',
+    downloadUrl: '/downloads/tea-shop.zip',
+    promptUrl: '/prompts/tea-shop.txt',
   },
   {
     id: '9', name: 'Coffee Shop', slug: 'coffee-shop',
@@ -103,9 +106,12 @@ export const templates: Template[] = [
   {
     id: '11', name: 'Juice Bar', slug: 'juice-bar',
     industry: 'Juice Bar', category: 'Food & Beverages',
-    description: 'Juice bar template with menu builder, health benefits section and online orders.',
-    stack: ['React', 'TypeScript', 'Tailwind', 'Framer Motion'], tags: ['juice', 'healthy', 'bar', 'beverages'],
-    tier: 'starter', status: 'coming-soon', featured: false, previewColor: '#050e04', accentColor: '#65a30d', pattern: 'vibrant',
+    description: 'Bright, high-energy cold-pressed juice bar (“Vivid”) — floating 3D juice-bubbles hero (React Three Fiber), intro-video landing, top-bar + app-style mobile bottom-tab nav, filterable 22-drink menu, cleanse programs, gallery lightbox and journal. Coconut-cream + raspberry + tangerine + lime “rainbow” palette, Syne type, 16 pages.',
+    stack: ['React', 'TypeScript', 'Tailwind', 'Framer Motion', 'React Three Fiber'], tags: ['juice', 'smoothie', 'cleanse', 'healthy', '3d'],
+    tier: 'pro', status: 'available', featured: true, previewColor: '#FFFDFA', accentColor: '#EC1C64', pattern: 'vibrant',
+    livePreviewUrl: '/previews/juice-bar/',
+    downloadUrl: '/downloads/juice-bar.zip',
+    promptUrl: '/prompts/juice-bar.txt',
   },
   {
     id: '12', name: 'Dessert Shop', slug: 'dessert-shop',

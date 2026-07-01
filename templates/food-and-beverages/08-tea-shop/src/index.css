@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   AMARA — Tea House
+   Jewel-toned pine-teal · jade · honey · copper · porcelain
+   ============================================================ */
+
+@layer base {
+  :root {
+    --rail: 84px; /* desktop left nav-rail width */
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-ink-900 text-porcelain-200 font-body antialiased;
+    background-image:
+      radial-gradient(900px 600px at 88% -5%, rgba(63,178,134,0.10), transparent 60%),
+      radial-gradient(700px 500px at -5% 100%, rgba(221,160,73,0.08), transparent 55%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display text-porcelain-100;
+    font-weight: 400;
+  }
+
+  ::selection {
+    background: rgba(63,178,134,0.35);
+    color: #F6F1E8;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #06100D; }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(#2E9070, #163029);
+    border-radius: 999px;
+    border: 2px solid #06100D;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: #3FB286; }
+}
+
+@layer components {
+  /* ---- Layout helpers ---- */
+  .container-amara { @apply mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-12; }
+  .section { @apply py-20 sm:py-28 lg:py-36; }
+
+  /* ---- Eyebrow / labels ---- */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 font-sans text-[0.7rem] uppercase tracking-[0.34em] text-jade-400;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-8 bg-jade-500/60;
+  }
+
+  /* ---- Buttons ---- */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-sans text-sm tracking-[0.12em] uppercase
+           transition-all duration-300 rounded-full select-none whitespace-nowrap;
+  }
+  .btn-primary {
+    @apply btn px-7 py-3.5 bg-jade-500 text-ink-950 font-medium
+           hover:bg-jade-400 hover:shadow-glow hover:-translate-y-0.5;
+  }
+  .btn-honey {
+    @apply btn px-7 py-3.5 bg-honey-grad text-ink-950 font-medium
+           hover:shadow-glow-honey hover:-translate-y-0.5;
+  }
+  .btn-outline {
+    @apply btn px-7 py-3.5 border border-jade-500/40 text-porcelain-100
+           hover:border-jade-400 hover:bg-jade-500/10 hover:-translate-y-0.5;
+  }
+  .btn-ghost {
+    @apply btn px-5 py-2.5 text-porcelain-200 hover:text-jade-300;
+  }
+
+  /* ---- Cards ---- */
+  .card {
+    @apply rounded-3xl border border-ink-600/70 bg-ink-800/70 backdrop-blur-sm shadow-card;
+  }
+  .card-hover {
+    @apply transition-all duration-500 hover:-translate-y-1.5 hover:border-jade-500/40 hover:shadow-steep;
+  }
+
+  /* ---- Inputs ---- */
+  .input {
+    @apply w-full rounded-xl border border-ink-600 bg-ink-900/60 px-4 py-3.5 text-porcelain-100
+           placeholder:text-sage-600 outline-none transition
+           focus:border-jade-500 focus:ring-2 focus:ring-jade-500/25;
+  }
+  .label { @apply mb-2 block font-sans text-xs uppercase tracking-[0.18em] text-sage-400; }
+
+  /* ---- Badges / chips ---- */
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-jade-500/30 bg-jade-500/10
+           px-3 py-1 font-sans text-xs tracking-wide text-jade-200;
+  }
+
+  /* ---- Text helpers ---- */
+  .jade-text {
+    background: linear-gradient(135deg, #5FC79B, #3FB286 55%, #2E9070);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .honey-text {
+    background: linear-gradient(135deg, #F4D599, #DDA049 55%, #C5842F);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+
+  /* ---- Decorative ---- */
+  .hairline { @apply h-px w-full bg-gradient-to-r from-transparent via-ink-500 to-transparent; }
+  .grain::before {
+    content: '';
+    position: absolute; inset: 0; pointer-events: none; opacity: 0.5;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  }
+
+  /* steam wisp used behind cups / hero */
+  .steam-wisp {
+    @apply absolute w-[3px] rounded-full bg-gradient-to-t from-transparent via-porcelain-100/40 to-transparent blur-[2px];
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+  .mask-fade-b {
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent);
+  }
+  /* offset main content past the desktop nav-rail */
+  .pl-rail { @apply lg:pl-[var(--rail)]; }
+}
+
+/* Reduced motion: kill decorative animation */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
